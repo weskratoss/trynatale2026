@@ -1,0 +1,9 @@
+{
+  "name": "giochi-di-natale",
+  "version": "1.0.0",
+  "description": "Sale di gioco multiutente con codice, per Natale in famiglia",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
